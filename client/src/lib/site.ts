@@ -2,7 +2,7 @@
 
 export const links = {
   resume:
-    "https://drive.google.com/file/d/1et7wuO0bAppl7PJYi3yvinv1R-A-zeoL/view?usp=sharing",
+    "https://drive.google.com/file/d/1pRoMvVFcMDQ1TFmsJ5ceNvfbmyspnAIJ/view?usp=sharing",
   email:
     "https://mail.google.com/mail/?view=cm&fs=1&to=om.shete.developer@gmail.com",
   github: "https://github.com/DevOm-AI",
